@@ -16,7 +16,7 @@ var messages = [
 	["die Fortsetzung va Tür 3"],
 	["eine sechs Jahre lang andauernde, von BDSM und Machtdynamiken geprägte Beziehung"],
 	[" written by an award-winning Danish-Ghanaian journalist and author"],
-	["deafsd gerne moi auf meim Rücken verwenden"],
+	["hot wie du und rot wie mei Nacken im sommer"],
 	["KA warum du a buach über autobahn-ausfahrten wüst"],
 	["Keinen ... für Nazis"],
 	["Das Buch hat den Waterstones Debut Fiction Prize 2026 gewonnen"],
